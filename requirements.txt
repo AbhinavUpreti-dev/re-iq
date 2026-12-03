@@ -1,0 +1,6 @@
+# RE-IQ Day 01 — pinned dependencies (Python 3.12)
+openai==3.62.2
+pydantic==2.14.4
+python-dotenv==1.2.4
+streamlit==1.68.0
+pytest==9.2.0
